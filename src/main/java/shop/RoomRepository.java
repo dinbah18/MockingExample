@@ -1,4 +1,4 @@
-package com.example;
+package shop;
 
 import java.util.List;
 import java.util.Optional;

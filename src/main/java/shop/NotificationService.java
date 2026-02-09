@@ -1,4 +1,4 @@
-package com.example;
+package shop;
 
 public interface NotificationService {
     void sendBookingConfirmation(Booking booking) throws NotificationException;
